@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Movie Hub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://via.placeholder.com/1600x400');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .movie-circle {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #ffc107;
+            transition: transform 0.3s ease;
+        }
+
+        .movie-circle:hover {
+            transform: scale(2);
+        }
+
+        .movie-circle-lg {
+            height: 280px;
+        }
+.movie-rectangle:hover{
+     transform: scale(2);
+}
+        .movie-rectangle {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="#">Movie Hub</a>
+    </div>
+</nav>
+
+<section class="hero text-center text-white py-5">
+    <div class="container py-5">
+        <h1 class="display-5 fw-bold text-warning">Explore the World of Movies</h1>
+        <p class="lead text-light">
+            Find reviews, ratings, and details about your favorite films all in one place.
+        </p>
+    </div>
+</section>
+
+<section class="container my-5">
+    <h2 class="text-center fw-bold text-dark mb-4">Popular Movies</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow h-100 border-0">
+                <img src="2.webp" class="movie-circle" alt="Inception">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title text-primary fw-bold">Inception</h5>
+                    <p class="card-text">
+                        A sci-fi thriller where skilled thieves enter dreams to steal secrets.
+                        Directed by Christopher Nolan, this movie challenges reality itself.
+                    </p>
+                    <p class="fw-bold text-warning mb-1">Rating: 8.8/10</p>
+                    <p class="mt-auto"><strong class="text-success">Genre:</strong> Sci-Fi, Action</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100 border-0">
+                <img src="7.webp" class="movie-circle movie-circle-lg" alt="The Avengers">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title text-primary fw-bold">The Avengers</h5>
+                    <p class="card-text">
+                        Earth's mightiest heroes unite to battle a powerful enemy threatening the planet.
+                        A must-watch for superhero fans.
+                    </p>
+                    <p class="fw-bold text-warning mb-1">Rating: 8.0/10</p>
+                    <p class="mt-auto"><strong class="text-purple">Genre:</strong> Action, Adventure</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100 border-0">
+                <img src="6.JPEG" class="movie-rectangle" alt="Interstellar">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title text-primary fw-bold">Interstellar</h5>
+                    <p class="card-text">
+                        A breathtaking journey through space as astronauts search for a new home for humanity.
+                        Emotional, scientific, and visually stunning.
+                    </p>
+                    <p class="fw-bold text-warning mb-1">Rating: 8.6/10</p>
+                    <p class="mt-auto"><strong class="text-danger">Genre:</strong> Sci-Fi, Drama</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="text-center">
+        <h2 class="fw-bold">About Movie Hub</h2>
+        <p class="text-muted mx-auto" style="max-width:700px;">
+            Movie Hub is your simple guide to discovering amazing films. Whether you love action,
+            science fiction, or drama, we bring you highlights, ratings, and short reviews to help
+            you choose what to watch next.
+        </p>
+    </div>
+</section>
+
+<footer class="bg-dark text-center text-light py-3">
+    <p class="mb-0">2026 <span class="text-warning">Movie Hub</span> | Designed with Bootstrap</p>
+</footer>
+
+</body>
+</html>
